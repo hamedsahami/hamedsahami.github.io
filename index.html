@@ -20,7 +20,7 @@
 <body>
   <header class="dark" id="top"><div class="wrap nav">
       <a class="brand" href="#top" aria-label="Hamed Sahami, home"><span class="mark">HS</span> Hamed Sahami</a>
-      <nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a class="optional" href="#work">Selected work</a><a class="optional" href="#expertise">Expertise</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+      <nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a class="optional" href="#work">Selected work</a><a class="optional" href="#expertise">Expertise</a><details class="books-menu"><summary>Books</summary><div class="books-dropdown"><a href="./chip-huyen/index.html"><strong>AI Engineering</strong><small>Farsi translation</small></a></div></details><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
     </div></header>
   <main>
   <div class="dark">
@@ -105,6 +105,8 @@
     <div class="footer"><span>© <span id="year">2026</span> Hamed Sahami</span><a href="#top">Back to top ↑</a></div>
   </div></footer>
   <style>
+    .books-menu{position:relative}.books-menu summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:6px}.books-menu summary::-webkit-details-marker{display:none}.books-menu summary:after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-3px}.books-menu[open] summary,.books-menu summary:hover{color:var(--lime)}.books-menu summary:focus-visible{outline:2px solid var(--lime);outline-offset:5px}.books-dropdown{position:absolute;top:calc(100% + 15px);right:0;min-width:190px;padding:6px;background:var(--panel);border:1px solid #39483e;border-radius:8px;box-shadow:0 12px 30px #0005;z-index:5}.books-dropdown a{display:block;padding:11px 12px;border-radius:5px}.books-dropdown a:hover{background:#26352b}.books-dropdown strong,.books-dropdown small{display:block}.books-dropdown strong{color:var(--white)}.books-dropdown small{color:var(--muted);margin-top:4px;font-size:12px}
+    @media(max-width:420px){.nav{gap:8px}.brand{font-size:15px;gap:6px}.mark{width:29px;height:29px;font-size:14px}.navlinks{gap:8px}.nav-contact{padding:7px 8px}}
     .executive-headline{max-width:570px;font-size:clamp(17px,1.55vw,23px);line-height:1.55;letter-spacing:-.025em;color:var(--white);margin:0 0 19px}.executive-headline strong{font-weight:700}.executive-headline span{color:var(--lime);font-weight:500;padding:0 2px}
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
     .about{border-bottom:1px solid var(--line);padding-bottom:54px}.about-grid{display:grid;grid-template-columns:1fr 2fr;gap:40px}.about-location{color:#536057;font-size:15px;margin-top:12px}.about-copy{max-width:850px}.about-copy p{color:#47534a;font-size:17px;line-height:1.7;margin-bottom:16px}.about-copy .about-lead{font-size:clamp(23px,2.4vw,36px);line-height:1.25;letter-spacing:-.045em;font-weight:600;color:var(--ink);margin-bottom:20px}.about-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}.about-facts div{border-top:1px solid #aeb8a6;padding-top:10px}.about-facts span{display:block;color:#59664f;font-size:10px;margin-bottom:6px}.about-facts strong{font-size:14px;line-height:1.4;font-weight:600}
